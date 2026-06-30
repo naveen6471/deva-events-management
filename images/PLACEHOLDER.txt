@@ -1,0 +1,9 @@
+Place your images here:
+- logo.png
+- decor1.jpg
+- decor2.jpg
+- decor3.jpg
+- 1.jpg
+- ch1.jpeg
+- ca1.jpg
+- whatsapp.png (optional - we have an inline SVG fallback or default styles)
